@@ -8,7 +8,7 @@
 
 
 
-Pytorch implementation of https://arxiv.org/pdf/2504.18179 
+
 
 
 
